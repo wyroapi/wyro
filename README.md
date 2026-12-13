@@ -1,5 +1,7 @@
 # wyro API: the connector that lets Claude post on Instagram, TikTok and LinkedIn
 
+[![mcptry](https://mcptry.com/badge/com.wyroapi/wyro)](https://mcptry.com/servers/com.wyroapi/wyro)
+
 **English** · [Español](README.es.md) · [Português](README.pt.md)
 
 [![npm @wyroapi/mcp](https://img.shields.io/npm/v/@wyroapi/mcp?label=%40wyroapi%2Fmcp)](https://www.npmjs.com/package/@wyroapi/mcp)
