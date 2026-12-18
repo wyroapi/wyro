@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.wyroapi/wyro",
+  "title": "wyro API",
+  "description": "Publish & schedule posts to Instagram, TikTok, LinkedIn, X & more from Claude, ChatGPT & n8n.",
+  "websiteUrl": "https://wyroapi.com/en/guide?utm_source=registry&utm_medium=directorio",
+  "repository": {
+    "url": "https://github.com/wyroapi/wyro",
+    "source": "github"
+  },
+  "version": "1.0.3",
+  "icons": [
+    {
+      "src": "https://wyroapi.com/icon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wyroapi.com/mcp/auth?src=registry"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://wyroapi.com/mcp?src=registry",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <key>. Optional: without it, wyro_empezar creates a free test key.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
