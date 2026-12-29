@@ -68,6 +68,16 @@ curl -X POST https://wyroapi.com/v1/posts \
   -d '{"text":"Hola desde mi agente","platforms":["linkedin"]}'
 ```
 
+## Pruébalo: 3 prompts para copiar
+
+Publica y programa posts en Instagram, Facebook, TikTok, LinkedIn, X, Threads, YouTube y Pinterest desde Claude, ChatGPT, Cursor o n8n. Vista previa y tu OK antes de cada publicación real. Modo prueba gratis y sin registro: cada post es simulado y devuelve un link de vista previa.
+
+- «Programa este post para Instagram y LinkedIn mañana a las 10»
+- «Muéstrame la vista previa antes de publicar en TikTok»
+- «Publica este anuncio en X y Threads»
+
+Categorías: redes sociales, marketing, publicación. Guía: https://wyroapi.com/guia
+
 ## Herramientas MCP
 
 | Herramienta | Para qué |

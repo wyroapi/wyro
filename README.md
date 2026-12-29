@@ -70,6 +70,16 @@ curl -X POST https://wyroapi.com/v1/posts \
   -d '{"text":"Hello from my agent","platforms":["linkedin"]}'
 ```
 
+## Try it: 3 prompts to copy
+
+Let Claude and other AI agents publish and schedule posts on Instagram, Facebook, TikTok, LinkedIn, X, Threads, YouTube and Pinterest. Preview and approval before every real post. Free test mode, no signup: in test mode every post is simulated and returns a preview link.
+
+- "Schedule this post for Instagram and LinkedIn tomorrow at 10am"
+- "Show me the preview before posting on TikTok"
+- "Post this announcement on X and Threads"
+
+Categories: social media, marketing, publishing. Guide: https://wyroapi.com/en/guide
+
 ## MCP tools
 
 | Tool | What it does |

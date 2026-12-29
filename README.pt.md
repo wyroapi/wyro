@@ -68,6 +68,16 @@ curl -X POST https://wyroapi.com/v1/posts \
   -d '{"text":"Olá do meu agente","platforms":["linkedin"]}'
 ```
 
+## Teste: 3 prompts para copiar
+
+Publique e agende posts no Instagram, Facebook, TikTok, LinkedIn, X, Threads, YouTube e Pinterest pelo Claude, ChatGPT, Cursor ou n8n. Prévia e a sua aprovação antes de cada publicação real. Modo teste grátis e sem cadastro: cada post é simulado e devolve um link de prévia.
+
+- "Agende este post para o Instagram e o LinkedIn amanhã às 10h"
+- "Mostre a prévia antes de publicar no TikTok"
+- "Publique este anúncio no X e no Threads"
+
+Categorias: redes sociais, marketing, publicação. Guia: https://wyroapi.com/pt/guia
+
 ## Ferramentas MCP
 
 | Ferramenta | Para quê |
