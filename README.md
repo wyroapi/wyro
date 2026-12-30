@@ -41,7 +41,7 @@ With the plugin: MCP signed in with your wyro account (run `/mcp` → wyro, no k
 Or just the MCP:
 
 ```
-claude mcp add --transport http wyro "https://wyroapi.com/mcp?lang=en"
+claude mcp add --transport http wyro "https://wyroapi.com/mcp?lang=en&src=readme"
 ```
 
 Without a key, the agent uses the `wyro_empezar` tool and creates a free test key. With the test key everything is simulated and returns a preview link.
@@ -51,20 +51,20 @@ Without a key, the agent uses the `wyro_empezar` tool and creates a free test ke
 ```toml
 # ~/.codex/config.toml (with WYRO_API_KEY exported)
 [mcp_servers.wyro]
-url = "https://wyroapi.com/mcp?lang=en"
+url = "https://wyroapi.com/mcp?lang=en&src=readme"
 bearer_token_env_var = "WYRO_API_KEY"
 ```
 
 ### Cursor
 
 ```json
-{ "mcpServers": { "wyro": { "url": "https://wyroapi.com/mcp?lang=en", "headers": { "Authorization": "Bearer wyro_sk_..." } } } }
+{ "mcpServers": { "wyro": { "url": "https://wyroapi.com/mcp?lang=en&src=readme", "headers": { "Authorization": "Bearer wyro_sk_..." } } } }
 ```
 
 ### REST API
 
 ```bash
-curl -X POST "https://wyroapi.com/v1/sandbox?lang=en"   # test key, no sign-up
+curl -X POST "https://wyroapi.com/v1/sandbox?lang=en&utm_source=readme&utm_medium=directorio"   # test key, no sign-up
 curl -X POST https://wyroapi.com/v1/posts \
   -H "Authorization: Bearer wyro_sk_..." -H "Content-Type: application/json" \
   -d '{"text":"Hello from my agent","platforms":["linkedin"]}'
